@@ -40,10 +40,10 @@ export default function Navbar() {
         initial={{ y: -100 }}
         animate={{ y: 0 }}
         className={cn(
-          'fixed top-0 left-0 right-0 z-50 transition-all duration-300',
+          'fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white',
           isScrolled
             ? 'bg-white/95 backdrop-blur-md shadow-lg'
-            : 'bg-transparent'
+            : 'bg-white/95'
         )}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -52,11 +52,11 @@ export default function Navbar() {
             <Link to="/" className="flex items-center space-x-2">
               <TreePine className={cn(
                 'h-8 w-8 transition-colors',
-                isScrolled ? 'text-green-800' : 'text-white'
+                isScrolled ? 'text-green-800' : 'text-green-800'
               )} />
               <span className={cn(
                 'text-xl font-bold transition-colors',
-                isScrolled ? 'text-green-800' : 'text-white'
+                isScrolled ? 'text-green-800' : 'text-green-800'
               )}>
                 Serenity Nature Resort
               </span>
@@ -74,7 +74,7 @@ export default function Navbar() {
                       ? 'text-yellow-400'
                       : isScrolled
                       ? 'text-gray-700 hover:text-green-800'
-                      : 'text-white hover:text-yellow-200'
+                      : 'text-gray-700 hover:text-yellow-200'
                   )}
                 >
                   {link.name}
