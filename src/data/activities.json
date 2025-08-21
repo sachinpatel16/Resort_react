@@ -1,0 +1,74 @@
+[
+  {
+    "id": "hiking-trails",
+    "name": "Guided Nature Hiking",
+    "description": "Explore pristine wilderness trails with our expert naturalist guides. Discover hidden waterfalls, wildlife, and breathtaking vistas on trails suited for all skill levels.",
+    "category": "Outdoor",
+    "duration": "2-4 hours",
+    "difficulty": "Beginner to Advanced",
+    "price": 45,
+    "image": "https://images.pexels.com/photos/1562/italian-landscape-mountains-nature.jpg",
+    "included": ["Professional guide", "Trail map", "Water bottle", "First aid kit"],
+    "schedule": ["8:00 AM", "2:00 PM"]
+  },
+  {
+    "id": "kayaking",
+    "name": "Lake Kayaking Adventure",
+    "description": "Paddle through crystal-clear waters surrounded by towering mountains. Perfect for beginners and experienced kayakers alike, with equipment and instruction provided.",
+    "category": "Outdoor",
+    "duration": "3 hours",
+    "difficulty": "Beginner Friendly",
+    "price": 60,
+    "image": "https://images.pexels.com/photos/1666816/pexels-photo-1666816.jpeg",
+    "included": ["Kayak rental", "Safety equipment", "Instruction", "Snacks"],
+    "schedule": ["9:00 AM", "1:00 PM", "4:00 PM"]
+  },
+  {
+    "id": "spa-wellness",
+    "name": "Forest Spa Retreat",
+    "description": "Rejuvenate your mind and body with our signature spa treatments using organic, locally-sourced ingredients. Includes forest aromatherapy and mineral soaks.",
+    "category": "Wellness",
+    "duration": "90 minutes",
+    "difficulty": "Relaxing",
+    "price": 120,
+    "image": "https://images.pexels.com/photos/3757957/pexels-photo-3757957.jpeg",
+    "included": ["Massage therapy", "Aromatherapy", "Herbal tea", "Relaxation lounge access"],
+    "schedule": ["10:00 AM", "1:00 PM", "4:00 PM", "7:00 PM"]
+  },
+  {
+    "id": "rock-climbing",
+    "name": "Rock Climbing Experience",
+    "description": "Scale natural rock formations with certified climbing instructors. All skill levels welcome, from beginner-friendly routes to challenging cliff faces.",
+    "category": "Outdoor",
+    "duration": "4 hours",
+    "difficulty": "Beginner to Expert",
+    "price": 85,
+    "image": "https://images.pexels.com/photos/2422290/pexels-photo-2422290.jpeg",
+    "included": ["Climbing gear", "Safety equipment", "Professional instruction", "Certificate"],
+    "schedule": ["8:00 AM", "1:00 PM"]
+  },
+  {
+    "id": "yoga-meditation",
+    "name": "Sunrise Yoga & Meditation",
+    "description": "Start your day with peaceful yoga and meditation sessions in our outdoor pavilion. Suitable for all levels with beautiful mountain sunrise views.",
+    "category": "Wellness",
+    "duration": "75 minutes",
+    "difficulty": "All Levels",
+    "price": 35,
+    "image": "https://images.pexels.com/photos/1051838/pexels-photo-1051838.jpeg",
+    "included": ["Yoga mat", "Meditation guide", "Herbal tea", "Blanket"],
+    "schedule": ["6:30 AM", "7:30 AM"]
+  },
+  {
+    "id": "cooking-class",
+    "name": "Farm-to-Table Cooking",
+    "description": "Learn to prepare gourmet meals using fresh, local ingredients in our professional kitchen. Take home recipes and new culinary skills.",
+    "category": "Indoor",
+    "duration": "3 hours",
+    "difficulty": "Beginner Friendly",
+    "price": 75,
+    "image": "https://images.pexels.com/photos/1435904/pexels-photo-1435904.jpeg",
+    "included": ["All ingredients", "Recipe cards", "Chef instruction", "Full meal"],
+    "schedule": ["10:00 AM", "3:00 PM"]
+  }
+]

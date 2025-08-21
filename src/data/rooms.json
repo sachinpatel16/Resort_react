@@ -1,0 +1,90 @@
+[
+  {
+    "id": "deluxe-forest",
+    "name": "Deluxe Forest View",
+    "description": "Immerse yourself in nature with panoramic forest views from your private balcony. These spacious rooms feature rustic-modern décor and all essential amenities.",
+    "price": 299,
+    "maxGuests": 2,
+    "size": "450 sq ft",
+    "bedType": "King Bed",
+    "images": [
+      "https://images.pexels.com/photos/271618/pexels-photo-271618.jpeg",
+      "https://images.pexels.com/photos/1743229/pexels-photo-1743229.jpeg",
+      "https://images.pexels.com/photos/1457842/pexels-photo-1457842.jpeg"
+    ],
+    "amenities": ["Forest View", "Private Balcony", "Mini Bar", "Wi-Fi", "Air Conditioning", "Room Service"],
+    "features": [
+      "Floor-to-ceiling windows",
+      "Organic cotton linens",
+      "Rainfall shower",
+      "Work desk",
+      "Coffee/tea maker"
+    ]
+  },
+  {
+    "id": "premium-lakeside",
+    "name": "Premium Lakeside Suite",
+    "description": "Wake up to breathtaking lake views in our premium suite. Featuring a separate living area and premium furnishings for the ultimate comfort experience.",
+    "price": 399,
+    "maxGuests": 4,
+    "size": "650 sq ft",
+    "bedType": "King Bed + Sofa Bed",
+    "images": [
+      "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg",
+      "https://images.pexels.com/photos/1267438/pexels-photo-1267438.jpeg",
+      "https://images.pexels.com/photos/1428348/pexels-photo-1428348.jpeg"
+    ],
+    "amenities": ["Lake View", "Separate Living Area", "Jacuzzi Tub", "Mini Bar", "Wi-Fi", "Room Service", "Fireplace"],
+    "features": [
+      "Panoramic lake views",
+      "Separate living and sleeping areas",
+      "Marble bathroom with jacuzzi",
+      "Private terrace",
+      "Premium amenities kit"
+    ]
+  },
+  {
+    "id": "luxury-treehouse",
+    "name": "Luxury Treehouse Villa",
+    "description": "An extraordinary experience awaits in our elevated treehouse villa. Suspended among ancient oaks, this unique accommodation offers unparalleled privacy and connection with nature.",
+    "price": 549,
+    "maxGuests": 2,
+    "size": "800 sq ft",
+    "bedType": "King Bed",
+    "images": [
+      "https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg",
+      "https://images.pexels.com/photos/1571453/pexels-photo-1571453.jpeg",
+      "https://images.pexels.com/photos/1454806/pexels-photo-1454806.jpeg"
+    ],
+    "amenities": ["Canopy Views", "Private Deck", "Outdoor Shower", "Fireplace", "Wi-Fi", "Butler Service", "Hot Tub"],
+    "features": [
+      "360-degree forest canopy views",
+      "Suspended walkway access",
+      "Outdoor shower with privacy screen",
+      "Private hot tub on deck",
+      "Complimentary nature guide service"
+    ]
+  },
+  {
+    "id": "presidential-suite",
+    "name": "Presidential Nature Suite",
+    "description": "The pinnacle of luxury accommodation. This expansive suite features multiple rooms, a private chef kitchen, and exclusive access to our VIP nature trails.",
+    "price": 799,
+    "maxGuests": 6,
+    "size": "1200 sq ft",
+    "bedType": "Master King + Twin Room",
+    "images": [
+      "https://images.pexels.com/photos/1457847/pexels-photo-1457847.jpeg",
+      "https://images.pexels.com/photos/271639/pexels-photo-271639.jpeg",
+      "https://images.pexels.com/photos/1134176/pexels-photo-1134176.jpeg"
+    ],
+    "amenities": ["Mountain Views", "Private Kitchen", "Butler Service", "VIP Trails Access", "Private Pool", "Concierge", "Spa Services"],
+    "features": [
+      "Two-bedroom layout with master suite",
+      "Full kitchen with premium appliances",
+      "Private infinity pool",
+      "Dedicated concierge service",
+      "Exclusive hiking trail access"
+    ]
+  }
+]

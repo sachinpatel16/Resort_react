@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "category": "Accommodations",
+    "title": "Luxury Treehouse Villa",
+    "image": "https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg",
+    "alt": "Elevated luxury treehouse villa suspended among ancient oak trees"
+  },
+  {
+    "id": 2,
+    "category": "Nature",
+    "title": "Mountain Lake Views",
+    "image": "https://images.pexels.com/photos/147411/italy-mountains-dawn-daybreak-147411.jpeg",
+    "alt": "Pristine mountain lake surrounded by forest at sunrise"
+  },
+  {
+    "id": 3,
+    "category": "Activities",
+    "title": "Rock Climbing Adventure",
+    "image": "https://images.pexels.com/photos/2422290/pexels-photo-2422290.jpeg",
+    "alt": "Professional rock climbing instruction on natural cliff faces"
+  },
+  {
+    "id": 4,
+    "category": "Dining",
+    "title": "Farm-to-Table Cuisine",
+    "image": "https://images.pexels.com/photos/1435904/pexels-photo-1435904.jpeg",
+    "alt": "Gourmet farm-to-table dining with locally sourced ingredients"
+  },
+  {
+    "id": 5,
+    "category": "Accommodations",
+    "title": "Presidential Nature Suite",
+    "image": "https://images.pexels.com/photos/271639/pexels-photo-271639.jpeg",
+    "alt": "Spacious presidential suite with panoramic mountain views"
+  },
+  {
+    "id": 6,
+    "category": "Wellness",
+    "title": "Sunrise Yoga Pavilion",
+    "image": "https://images.pexels.com/photos/1051838/pexels-photo-1051838.jpeg",
+    "alt": "Outdoor yoga session at sunrise with mountain backdrop"
+  },
+  {
+    "id": 7,
+    "category": "Activities",
+    "title": "Lake Kayaking",
+    "image": "https://images.pexels.com/photos/1666816/pexels-photo-1666816.jpeg",
+    "alt": "Peaceful kayaking experience on crystal-clear mountain lake"
+  },
+  {
+    "id": 8,
+    "category": "Nature",
+    "title": "Forest Walking Trails",
+    "image": "https://images.pexels.com/photos/1562/italian-landscape-mountains-nature.jpg",
+    "alt": "Well-maintained hiking trails through pristine wilderness"
+  },
+  {
+    "id": 9,
+    "category": "Wellness",
+    "title": "Forest Spa Sanctuary",
+    "image": "https://images.pexels.com/photos/3757957/pexels-photo-3757957.jpeg",
+    "alt": "Tranquil spa treatment room with natural forest views"
+  },
+  {
+    "id": 10,
+    "category": "Accommodations",
+    "title": "Lakeside Suite Balcony",
+    "image": "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg",
+    "alt": "Private balcony overlooking pristine lake and mountains"
+  },
+  {
+    "id": 11,
+    "category": "Dining",
+    "title": "Outdoor Dining Terrace",
+    "image": "https://images.pexels.com/photos/1581384/pexels-photo-1581384.jpeg",
+    "alt": "Elegant outdoor dining terrace with mountain views"
+  },
+  {
+    "id": 12,
+    "category": "Nature",
+    "title": "Wildflower Meadows",
+    "image": "https://images.pexels.com/photos/1054218/pexels-photo-1054218.jpeg",
+    "alt": "Colorful wildflower meadows in full spring bloom"
+  }
+]

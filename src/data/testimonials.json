@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Sarah & Michael Johnson",
+    "location": "Denver, CO",
+    "rating": 5,
+    "text": "Our romantic getaway at Serenity Nature Resort exceeded all expectations. The treehouse villa was magical, and the couples spa treatment was absolutely divine. We'll definitely be back!",
+    "package": "Romantic Forest Getaway",
+    "image": "https://images.pexels.com/photos/1130626/pexels-photo-1130626.jpeg"
+  },
+  {
+    "id": 2,
+    "name": "David Chen",
+    "location": "San Francisco, CA",
+    "rating": 5,
+    "text": "The adventure weekend package was incredible! Professional guides, top-notch equipment, and breathtaking scenery. The rock climbing session was the highlight of my year.",
+    "package": "Adventure Weekend Package",
+    "image": "https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg"
+  },
+  {
+    "id": 3,
+    "name": "Emily Rodriguez",
+    "location": "Austin, TX",
+    "rating": 5,
+    "text": "The wellness retreat was exactly what I needed. The spa treatments, yoga sessions, and healthy cuisine helped me reset completely. The staff was incredibly attentive and professional.",
+    "package": "Wellness & Detox Retreat",
+    "image": "https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg"
+  },
+  {
+    "id": 4,
+    "name": "The Thompson Family",
+    "location": "Phoenix, AZ",
+    "rating": 5,
+    "text": "Our family adventure was perfect! The kids loved the nature programs, and we parents enjoyed the beautiful accommodations and activities. Great memories were made here.",
+    "package": "Family Nature Adventure",
+    "image": "https://images.pexels.com/photos/1080213/pexels-photo-1080213.jpeg"
+  },
+  {
+    "id": 5,
+    "name": "Amanda & James Miller",
+    "location": "Seattle, WA",
+    "rating": 5,
+    "text": "From the moment we arrived, we felt welcomed and pampered. The lakeside suite had stunning views, and every meal was a culinary delight. This place is pure magic!",
+    "package": "Premium Lakeside Suite",
+    "image": "https://images.pexels.com/photos/1181690/pexels-photo-1181690.jpeg"
+  }
+]

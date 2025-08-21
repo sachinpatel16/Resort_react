@@ -1,0 +1,94 @@
+[
+  {
+    "id": "romantic-getaway",
+    "name": "Romantic Forest Getaway",
+    "description": "Perfect for couples seeking intimate moments in nature. Includes luxury accommodation, couples spa treatment, private dining, and romantic activities.",
+    "price": 599,
+    "duration": "2 Days, 1 Night",
+    "maxGuests": 2,
+    "image": "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg",
+    "included": [
+      "1 night in Premium Lakeside Suite",
+      "Couples spa treatment (90 minutes)",
+      "Private candlelit dinner for two",
+      "Champagne and chocolate welcome gift",
+      "Late checkout until 2 PM",
+      "Sunrise yoga session"
+    ],
+    "highlights": ["Private dining", "Spa treatment", "Romantic setting", "Lakeside views"]
+  },
+  {
+    "id": "adventure-weekend",
+    "name": "Adventure Weekend Package",
+    "description": "For thrill-seekers and outdoor enthusiasts. Action-packed weekend with hiking, climbing, kayaking, and more. All equipment and meals included.",
+    "price": 449,
+    "duration": "2 Days, 1 Night",
+    "maxGuests": 4,
+    "image": "https://images.pexels.com/photos/2422290/pexels-photo-2422290.jpeg",
+    "included": [
+      "1 night accommodation in Deluxe Forest View",
+      "Guided hiking expedition",
+      "Rock climbing session",
+      "Kayaking adventure",
+      "All meals and equipment",
+      "Professional adventure guide"
+    ],
+    "highlights": ["Multiple activities", "Expert guides", "All equipment", "Adventure certificate"]
+  },
+  {
+    "id": "wellness-retreat",
+    "name": "Wellness & Detox Retreat",
+    "description": "Rejuvenate your mind, body, and soul with our comprehensive wellness program. Includes spa treatments, yoga, meditation, and healthy cuisine.",
+    "price": 699,
+    "duration": "3 Days, 2 Nights",
+    "maxGuests": 2,
+    "image": "https://images.pexels.com/photos/3757957/pexels-photo-3757957.jpeg",
+    "included": [
+      "2 nights in Premium Lakeside Suite",
+      "Daily spa treatments",
+      "Yoga and meditation sessions",
+      "Healthy gourmet meals",
+      "Detox consultation",
+      "Wellness workshop",
+      "Herbal tea selection"
+    ],
+    "highlights": ["Comprehensive wellness", "Daily treatments", "Healthy cuisine", "Expert guidance"]
+  },
+  {
+    "id": "family-adventure",
+    "name": "Family Nature Adventure",
+    "description": "Perfect for families wanting to connect with nature together. Kid-friendly activities, family rooms, and supervised programs for children.",
+    "price": 799,
+    "duration": "3 Days, 2 Nights",
+    "maxGuests": 6,
+    "image": "https://images.pexels.com/photos/1454806/pexels-photo-1454806.jpeg",
+    "included": [
+      "2 nights in Presidential Nature Suite",
+      "Family hiking adventures",
+      "Kids' nature education program",
+      "Family kayaking session",
+      "All meals included",
+      "Child supervision available",
+      "Nature scavenger hunt"
+    ],
+    "highlights": ["Family-friendly", "Kids programs", "Educational activities", "Spacious accommodation"]
+  },
+  {
+    "id": "day-escape",
+    "name": "Day Escape Package",
+    "description": "Perfect for those short on time but seeking natural rejuvenation. A full day of activities, meals, and relaxation without overnight stay.",
+    "price": 149,
+    "duration": "Full Day (9 AM - 6 PM)",
+    "maxGuests": 2,
+    "image": "https://images.pexels.com/photos/1051838/pexels-photo-1051838.jpeg",
+    "included": [
+      "Welcome breakfast",
+      "Choice of outdoor activity",
+      "Spa treatment (60 minutes)",
+      "Gourmet lunch",
+      "Afternoon tea",
+      "Pool and facility access"
+    ],
+    "highlights": ["No overnight stay", "Full day activities", "Spa included", "All meals"]
+  }
+]
